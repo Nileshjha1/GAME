@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
+import "./globals.css";
 
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Doodle Dash - Real-time P2P Pictionary",
-  description: "A 100% serverless real-time collaborative drawing game.",
+  title: "Tic Tac Toe - Serverless Multiplayer",
+  description: "A professional real-time Tic Tac Toe game powered by Pusher and Next.js.",
 };
 
 export default function RootLayout({
@@ -15,7 +16,9 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className={inter.className}>{children}</body>
+      <body className={inter.className}>
+        {children}
+      </body>
     </html>
   );
 }
